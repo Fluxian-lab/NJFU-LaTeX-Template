@@ -2,13 +2,13 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![TeX Live](https://img.shields.io/badge/TeX%20Live-2024%2B-blue)](https://tug.org/texlive/)
-[![Build](https://github.com/XCmiaow/NJFU-LaTeX-Template/actions/workflows/build.yml/badge.svg)](https://github.com/XCmiaow/NJFU-LaTeX-Template/actions/workflows/build.yml)
+[![Build](https://github.com/Fluxian-lab/NJFU-LaTeX-Template/actions/workflows/build.yml/badge.svg)](https://github.com/Fluxian-lab/NJFU-LaTeX-Template/actions/workflows/build.yml)
 
 南林课程论文 LaTeX 模板，基于 `ctexart` + **XeLaTeX** 编译。
 
 ## 普通同学下载
 
-第一次使用请下载 [最新 Release](https://github.com/XCmiaow/NJFU-LaTeX-Template/releases/latest) 里的 `njfu-course-paper-*-overleaf.zip`，上传到 Overleaf 后把编译器设为 **XeLaTeX**。
+第一次使用请下载 [最新 Release](https://github.com/Fluxian-lab/NJFU-LaTeX-Template/releases/latest) 里的 `njfu-course-paper-*-overleaf.zip`，上传到 Overleaf 后把编译器设为 **XeLaTeX**。
 
 详细步骤见 [第一次使用完整流程](docs/student-quickstart.md)。完全没用过 Overleaf 时，先看 [Overleaf 手把手使用教程](docs/overleaf-step-by-step.md)。
 
@@ -81,12 +81,12 @@
 
 ### Overleaf（在线，推荐）
 
-1. 下载 [Overleaf 模板包](https://github.com/XCmiaow/NJFU-LaTeX-Template/releases)（`*-overleaf.zip`）
+1. 下载 [Overleaf 模板包](https://github.com/Fluxian-lab/NJFU-LaTeX-Template/releases)（`*-overleaf.zip`）
 2. 打开 [Overleaf](https://www.overleaf.com/)，**New Project → Upload Project**，选择 zip 文件
 3. 在 Overleaf 的 **Menu → Compiler** 中选择 **XeLaTeX**
 4. 修改 `paper-info.tex` 中的个人信息，开始写作
 
-完整源码包和示例 PDF 可在 [Releases](https://github.com/XCmiaow/NJFU-LaTeX-Template/releases) 下载。
+完整源码包和示例 PDF 可在 [Releases](https://github.com/Fluxian-lab/NJFU-LaTeX-Template/releases) 下载。
 
 ### 本地编译
 
